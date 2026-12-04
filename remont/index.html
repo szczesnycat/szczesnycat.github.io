@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Прораб» — ремонт квартир под ключ с фиксированной сметой</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--soft:#f3f5f8;--ink:#14213d;--muted:#5c6b80;--orange:#ff7a1a;--blue:#1f4b99}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.top{background:var(--ink);color:#cfd6e2;font-size:14px}
+.top .wrap{display:flex;justify-content:space-between;height:38px;align-items:center}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{font-weight:800;font-size:24px}.logo b{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:#fff;padding:15px 28px;border-radius:12px;font-weight:800;border:none;cursor:pointer;font:inherit;font-weight:800}
+.btn:hover{filter:brightness(1.05)}
+.hero{background:linear-gradient(120deg,#eef3fb,#fff 60%);padding:60px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:50px;line-height:1.1;margin-bottom:18px}
+.hero h1 span{color:var(--orange)}
+.hero ul{list-style:none;margin:18px 0 28px}
+.hero li{padding-left:30px;position:relative;margin:8px 0;font-weight:600}
+.hero li:before{content:'✓';position:absolute;left:0;color:#fff;background:var(--orange);width:20px;height:20px;border-radius:50%;font-size:12px;display:grid;place-items:center;top:3px}
+.calc{background:#fff;border-radius:20px;padding:28px;box-shadow:0 20px 50px rgba(20,33,61,.12)}
+.calc h3{margin-bottom:14px}
+.calc label{display:block;font-size:14px;color:var(--muted);margin:12px 0 6px}
+.calc input[type=range]{width:100%}
+.calc select{width:100%;padding:12px;border-radius:10px;border:1px solid #d7dde7;font:inherit}
+.total{margin:18px 0;font-size:30px;font-weight:800;color:var(--blue)}
+section{padding:80px 0}
+h2{font-size:38px;margin-bottom:30px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--soft);border-radius:18px;padding:24px;position:relative}
+.step:before{counter-increment:s;content:counter(s);font-size:44px;font-weight:800;color:var(--orange);opacity:.9}
+.step p{color:var(--muted);font-size:15px}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.case{border-radius:18px;overflow:hidden;background:var(--soft)}
+.ph{height:180px;display:grid;grid-template-columns:1fr 1fr}
+.ph div{display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;letter-spacing:1px}
+.before{background:repeating-linear-gradient(45deg,#8a8f99 0 10px,#9aa0aa 10px 20px)}
+.after1{background:linear-gradient(135deg,#d9c3a5,#a77b52)}
+.after2{background:linear-gradient(135deg,#9ec5c0,#3f7f7a)}
+.after3{background:linear-gradient(135deg,#c9cfe0,#5a6a9a)}
+.case .t{padding:16px 18px}.case small{color:var(--muted)}
+.guar{background:var(--ink);color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.guar b{font-size:34px;color:var(--orange);display:block}
+.lead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+form{display:grid;gap:12px}
+input[type=text],input[type=tel]{padding:15px;border-radius:12px;border:1px solid #d7dde7;font:inherit}
+.note{display:none;color:#1b8a3a;font-weight:700}
+footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid #e6eaf0}
+@media(max-width:860px){.hero .wrap,.lead{grid-template-columns:1fr}.hero h1{font-size:36px}.steps{grid-template-columns:1fr 1fr}.cases,.guar{grid-template-columns:1fr}.top .hide{display:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Работаем по договору · гарантия 3 года</span><span class="hide">+7 (900) 000-00-00 · ежедневно 9:00–21:00</span></div></div>
+<header><div class="wrap"><a class="logo" href="#">Про<b>раб</b></a><a class="btn" href="#lead">Бесплатный замер</a></div></header>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Ремонт квартир под ключ <span>по фиксированной смете</span></h1>
+    <p style="color:var(--muted);font-size:18px">Цена не вырастет после начала работ — прописываем её в договоре.</p>
+    <ul><li>Сроки от 45 дней с поэтапной оплатой</li><li>Фотоотчёт каждый день в мессенджере</li><li>Закупка материалов со скидкой до 15%</li></ul>
+    <a class="btn" href="#lead">Получить смету за 1 день</a>
+  </div>
+  <div class="calc">
+    <h3>Калькулятор стоимости</h3>
+    <label>Площадь: <b id="aV">50</b> м²</label>
+    <input id="a" type="range" min="20" max="150" value="50">
+    <label>Тип ремонта</label>
+    <select id="t"><option value="7000">Косметический — от 7 000 ₽/м²</option><option value="12000" selected>Капитальный — от 12 000 ₽/м²</option><option value="19000">Дизайнерский — от 19 000 ₽/м²</option></select>
+    <div class="total" id="sum"></div>
+    <a class="btn" href="#lead" style="width:100%;text-align:center">Зафиксировать цену</a>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Как мы работаем</h2>
+  <div class="steps">
+    <div class="step"><h3>Замер</h3><p>Бесплатно приедем в удобное время</p></div>
+    <div class="step"><h3>Смета</h3><p>Точная цена за 1 день, без скрытых работ</p></div>
+    <div class="step"><h3>Договор</h3><p>Фиксируем цену, сроки и гарантию</p></div>
+    <div class="step"><h3>Ремонт</h3><p>Ежедневные фотоотчёты и приёмка этапов</p></div>
+  </div>
+</div></section>
+
+<section style="background:var(--soft)"><div class="wrap">
+  <h2>Наши работы</h2>
+  <div class="cases">
+    <div class="case"><div class="ph"><div class="before">ДО</div><div class="after1">ПОСЛЕ</div></div><div class="t"><b>Однокомнатная, 38 м²</b><br><small>Капитальный · 52 дня</small></div></div>
+    <div class="case"><div class="ph"><div class="before">ДО</div><div class="after2">ПОСЛЕ</div></div><div class="t"><b>Двухкомнатная, 61 м²</b><br><small>Дизайнерский · 74 дня</small></div></div>
+    <div class="case"><div class="ph"><div class="before">ДО</div><div class="after3">ПОСЛЕ</div></div><div class="t"><b>Студия, 27 м²</b><br><small>Косметический · 21 день</small></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="guar">
+    <div><b>3 года</b>гарантия на все работы</div>
+    <div><b>0 ₽</b>доплат сверх сметы</div>
+    <div><b>-15%</b>на материалы у партнёров</div>
+  </div>
+</div></section>
+
+<section id="lead" style="background:var(--soft)"><div class="wrap lead">
+  <div><h2>Бесплатный замер и смета</h2><p style="color:var(--muted)">Оставьте телефон — перезвоним в течение 15 минут и согласуем время.</p></div>
+  <form onsubmit="event.preventDefault();this.querySelector('.note').style.display='block';this.reset();">
+    <input type="text" required placeholder="Имя">
+    <input type="tel" required placeholder="Телефон">
+    <input type="text" placeholder="Адрес или район (необязательно)">
+    <button class="btn" type="submit">Вызвать замерщика</button>
+    <p class="note">Спасибо! Это демо-сайт — заявка никуда не отправлена.</p>
+  </form>
+</div></section>
+
+<footer>«Прораб» — демонстрационный сайт. Все названия, цены и контакты вымышлены.</footer>
+<script>
+const a=document.getElementById('a'),t=document.getElementById('t'),s=document.getElementById('sum'),v=document.getElementById('aV');
+function upd(){v.textContent=a.value;s.textContent='≈ '+(a.value*t.value).toLocaleString('ru-RU')+' ₽'}
+a.oninput=upd;t.onchange=upd;upd();
+</script>
+</body>
+</html>

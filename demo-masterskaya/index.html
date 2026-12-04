@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мастер Виктор — ремонт обуви и ключи в Митино</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f4efe7; --paper:#fbf8f3; --ink:#2a2420; --soft:#6f655b;
+    --rust:#a8492f; --rust-dk:#8a3b25; --line:#e3dace; --leather:#3a2d22;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font:17px/1.7 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:600;line-height:1.2;}
+  a{color:inherit;}
+  .demo{background:var(--leather);color:#d8cbbb;font-size:13px;text-align:center;padding:7px 14px;}
+  .demo b{color:#fff;}
+
+  .bar{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid var(--line);}
+  .bar .in{max-width:980px;margin:0 auto;padding:16px 22px;display:flex;align-items:baseline;gap:18px;}
+  .brand{font-family:"Lora",serif;font-weight:600;font-size:21px;}
+  .brand small{display:block;font-family:"Inter";font-weight:400;font-size:11px;letter-spacing:2px;
+    text-transform:uppercase;color:var(--soft);margin-top:2px;}
+  .bar nav{margin-left:auto;display:flex;gap:26px;font-size:15px;}
+  .bar nav a{color:var(--soft);text-decoration:none;}
+  .bar nav a:hover{color:var(--ink);}
+  @media(max-width:680px){.bar nav{display:none;}}
+
+  .hero{max-width:980px;margin:0 auto;padding:70px 22px 54px;}
+  .kicker{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--rust);font-weight:600;}
+  .hero h1{font-size:clamp(32px,6vw,54px);margin:14px 0 18px;max-width:14ch;}
+  .hero .lead{font-size:20px;color:var(--soft);max-width:48ch;margin:0 0 30px;}
+  .cta{display:inline-block;background:var(--rust);color:#fff;text-decoration:none;
+    padding:14px 28px;border-radius:2px;font-weight:600;letter-spacing:.3px;}
+  .cta:hover{background:var(--rust-dk);}
+  .hero .meta{margin-top:30px;display:flex;gap:30px;flex-wrap:wrap;color:var(--soft);font-size:15px;}
+  .hero .meta b{color:var(--ink);font-family:"Lora",serif;font-size:22px;display:block;}
+
+  .band{background:var(--leather);color:#efe7db;}
+  .band .in{max-width:980px;margin:0 auto;padding:16px 22px;font-size:15px;
+    display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;text-align:center;}
+  .band b{color:#fff;}
+
+  section{max-width:980px;margin:0 auto;padding:62px 22px;}
+  .h-row{display:flex;align-items:baseline;gap:16px;margin-bottom:28px;}
+  .h-row h2{font-size:30px;margin:0;}
+  .h-row .rule{flex:1;height:1px;background:var(--line);}
+
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:2px 44px;}
+  @media(max-width:680px){.services{grid-template-columns:1fr;}}
+  .srv{padding:18px 0;border-bottom:1px solid var(--line);}
+  .srv h3{font-size:19px;margin:0 0 4px;}
+  .srv p{margin:0;color:var(--soft);font-size:15px;}
+
+  .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .about .in{max-width:980px;margin:0 auto;padding:60px 22px;display:grid;grid-template-columns:1.4fr 1fr;gap:46px;align-items:center;}
+  @media(max-width:680px){.about .in{grid-template-columns:1fr;gap:26px;}}
+  .about h2{font-size:28px;margin:0 0 16px;}
+  .about p{color:#473f38;font-size:17px;margin:0 0 14px;}
+  .sign{font-family:"Lora",serif;font-style:italic;font-size:22px;color:var(--rust);margin-top:6px;}
+  .portrait{background:linear-gradient(160deg,#6a533f,#3a2d22);border-radius:3px;aspect-ratio:4/5;
+    display:flex;align-items:flex-end;padding:22px;color:#e9ddcd;font-family:"Lora",serif;font-size:18px;}
+
+  .prices{max-width:620px;}
+  .prow{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px dotted var(--line);}
+  .prow .d{flex:1;} .prow .leaders{flex:1;border-bottom:1px dotted #cdc2b2;transform:translateY(-4px);}
+  .prow b{font-family:"Lora",serif;color:var(--ink);white-space:nowrap;}
+  .note{color:var(--soft);font-size:14px;margin-top:16px;}
+
+  .contact{background:var(--leather);color:#f1e9dd;}
+  .contact .in{max-width:980px;margin:0 auto;padding:62px 22px;}
+  .contact h2{color:#fff;font-size:30px;margin:0 0 10px;}
+  .contact p{color:#cabba8;max-width:46ch;}
+  .cgrid{display:flex;gap:46px;flex-wrap:wrap;margin-top:26px;}
+  .cgrid .b b{display:block;font-family:"Lora",serif;font-size:22px;color:#fff;margin-bottom:2px;}
+  .cgrid .b span{color:#cabba8;font-size:15px;}
+  .phone-btn{display:inline-block;margin-top:26px;background:var(--rust);color:#fff;text-decoration:none;
+    padding:14px 28px;border-radius:2px;font-weight:600;}
+  .phone-btn:hover{background:var(--rust-dk);}
+
+  footer{max-width:980px;margin:0 auto;padding:26px 22px;color:var(--soft);font-size:14px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+</style>
+</head>
+<body>
+
+<div class="demo">Это <b>демо-сайт</b> вымышленного мастера — образец работы. Такой компании не существует.</div>
+
+<div class="bar">
+  <div class="in">
+    <div class="brand">Мастер Виктор<small>Митино · с 2008 года</small></div>
+    <nav>
+      <a href="#services">Что чиню</a>
+      <a href="#about">О себе</a>
+      <a href="#prices">Цены</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="kicker">Ремонт обуви · ключи · кожа</div>
+  <h1>Чиню обувь руками, а не на конвейере</h1>
+  <p class="lead">Маленькая мастерская в Митино. Работаю сам, за качество отвечаю лично. Чаще всего — при вас, пока ждёте.</p>
+  <a class="cta" href="#contact">Узнать цену и адрес</a>
+  <div class="meta">
+    <div><b>16 лет</b> в ремонте</div>
+    <div><b>15 минут</b> на простую пару</div>
+    <div><b>Гарантия</b> на всю работу</div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="in">Набойки, каблуки, молнии, подошва, ключи, сумки — <b>без «приходите через неделю»</b>, почти всё делаю сразу.</div>
+</div>
+
+<section id="services">
+  <div class="h-row"><h2>Что чиню</h2><div class="rule"></div></div>
+  <div class="services">
+    <div class="srv"><h3>Обувь</h3><p>Набойки, каблуки, подошва, профилактика, молнии, растяжка, подклейка.</p></div>
+    <div class="srv"><h3>Ключи</h3><p>Квартирные и домофонные. Копия обычного ключа — пара минут.</p></div>
+    <div class="srv"><h3>Кожгалантерея</h3><p>Сумки, ремни, куртки: фурнитура, бегунки, мелкий ремонт.</p></div>
+    <div class="srv"><h3>Мелочи</h3><p>Батарейки в часы, ремешки, подшить и ушить по месту.</p></div>
+  </div>
+</section>
+
+<div class="about" id="about">
+  <div class="in">
+    <div>
+      <h2>Коротко о себе</h2>
+      <p>Меня зовут Виктор. Ремонтом занимаюсь шестнадцатый год — начинал подмастерьем, теперь своя мастерская у метро.</p>
+      <p>Не люблю халтуру: если берусь, делаю так, чтобы пара отходила ещё не один сезон. Если вижу, что чинить невыгодно и проще купить новое — скажу честно, а не возьму деньги зря.</p>
+      <div class="sign">— Виктор</div>
+    </div>
+    <div class="portrait">Мастерская у метро Митино</div>
+  </div>
+</div>
+
+<section id="prices">
+  <div class="h-row"><h2>Цены</h2><div class="rule"></div></div>
+  <div class="prices">
+    <div class="prow"><span class="d">Набойки, пара</span><span class="leaders"></span><b>от 400 ₽</b></div>
+    <div class="prow"><span class="d">Замена каблука</span><span class="leaders"></span><b>от 600 ₽</b></div>
+    <div class="prow"><span class="d">Профилактика подошвы</span><span class="leaders"></span><b>от 700 ₽</b></div>
+    <div class="prow"><span class="d">Молния в сапог</span><span class="leaders"></span><b>от 900 ₽</b></div>
+    <div class="prow"><span class="d">Ключ квартирный, копия</span><span class="leaders"></span><b>от 150 ₽</b></div>
+    <div class="prow"><span class="d">Ключ домофонный</span><span class="leaders"></span><b>от 300 ₽</b></div>
+    <div class="prow"><span class="d">Батарейка в часы</span><span class="leaders"></span><b>от 250 ₽</b></div>
+  </div>
+  <p class="note">Точную цену скажу, когда посмотрю на месте — зависит от материала и работы. Без «накруток» после.</p>
+</section>
+
+<div class="contact" id="contact">
+  <div class="in">
+    <h2>Заходите или звоните</h2>
+    <p>Посмотрю, честно скажу цену и срок. Чаще всего чинить начинаю при вас.</p>
+    <div class="cgrid">
+      <div class="b"><b>+7 (000) 000-00-00</b><span>звонок или сообщение</span></div>
+      <div class="b"><b>Митино</b><span>ул. Примерная, 1, у метро</span></div>
+      <div class="b"><b>Пн–Вс</b><span>10:00 — 20:00</span></div>
+    </div>
+    <a class="phone-btn" href="tel:+70000000000">Позвонить мастеру</a>
+  </div>
+</div>
+
+<footer>
+  <div>Мастер Виктор · ремонт обуви и ключи · Митино</div>
+  <div>Демо-образец · сделал The_Histi</div>
+</footer>
+</body>
+</html>
