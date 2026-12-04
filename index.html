@@ -107,7 +107,7 @@ footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border
   </form>
 </div></section>
 
-<footer>Made by The_Histi · Все проекты в портфолио — демонстрационные, названия вымышлены.</footer>
+<footer>Связь: <a href="https://t.me/swatbol1">Telegram @swatbol1</a> · <a href="mailto:the_histi@mail.ru">the_histi@mail.ru</a><br>Made by The_Histi ·Все проекты в портфолио — демонстрационные, названия вымышлены.</footer>
 <script>
 // Впиши сюда ник Telegram для заявок без @
 const CONTACT = 'swatbol1';
@@ -119,7 +119,7 @@ document.getElementById('brief').addEventListener('submit', e => {
   const text = 'Заявка на сайт\n' + fields.map((x, i) => names[i] + ': ' + (x.value || '—')).join('\n');
   box.value = text; box.hidden = false; note.style.display = 'block';
   if (CONTACT) {
-    note.textContent = 'Открываю Telegram: нажмите там «Отправить». Если не открылся, скопируйте текст выше и напишите @' + CONTACT;
+    note.textContent = 'Открываю Telegram: нажмите там «Отправить». Если не открылся, скопируйте текст выше и напишите @' + CONTACT + ' или на почту the_histi@mail.ru';
     window.open('https://t.me/' + CONTACT + '?text=' + encodeURIComponent(text), '_blank');
   } else {
     note.textContent = 'Заявка составлена, но ещё не отправлена. Скопируйте текст и пришлите его в переписку, откуда вы пришли.';
