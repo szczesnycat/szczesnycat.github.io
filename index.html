@@ -1,130 +1,274 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The_Histi — сайты для бизнеса за 3 дня</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The_Histi — сайты для локального бизнеса</title>
+<meta name="description" content="Сайты для салонов, барбершопов, сервисов и мастерских: дизайн под ваш бизнес, онлайн-запись и заявки в Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0e1015;--panel:#171a22;--line:#262a35;--ink:#f1f3f8;--muted:#9aa2b5;--lime:#c6f432}
+:root{--bg:#f4f2ee;--ink:#0f0f10;--mut:#6b6a67;--line:#d9d5cd;--card:#fff;--acc:#2f5bff;--acc2:#e9ff5c}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-header .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
-.logo{font-family:Unbounded,sans-serif;font-weight:800;font-size:18px}.logo span{color:var(--lime)}
-.btn{display:inline-block;background:var(--lime);color:#0e1015;padding:14px 26px;border-radius:12px;font-weight:700;border:none;cursor:pointer;font:inherit;font-weight:700}
-.btn.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.hero{padding:70px 0 60px}
-.hero h1{font-family:Unbounded,sans-serif;font-size:54px;line-height:1.08;max-width:850px;margin-bottom:22px}
-.hero h1 span{color:var(--lime)}
-.hero p{color:var(--muted);font-size:19px;max-width:640px;margin-bottom:30px}
-.hero .b{display:flex;gap:12px;flex-wrap:wrap}
-.badges{display:flex;gap:26px;flex-wrap:wrap;margin-top:40px;color:var(--muted)}
-.badges b{color:var(--ink);font-size:22px;display:block}
-section{padding:70px 0;border-top:1px solid var(--line)}
-h2{font-family:Unbounded,sans-serif;font-size:34px;margin-bottom:30px}
-.works{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.work{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.2s;display:block}
-.work:hover{transform:translateY(-4px);border-color:var(--lime)}
-.thumb{height:300px;overflow:hidden;position:relative;background:#fff}
-.thumb iframe{width:1280px;height:960px;border:0;transform:scale(.4);transform-origin:0 0;pointer-events:none}
-.work .t{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.work small{color:var(--muted)}
-.tagx{font-size:13px;color:var(--lime);border:1px solid var(--line);padding:4px 10px;border-radius:999px;white-space:nowrap}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.plan{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px}
-.plan.hot{border-color:var(--lime)}
-.plan .p{font-family:Unbounded,sans-serif;font-size:30px;margin:10px 0 4px}
-.plan .d{color:var(--lime);font-weight:600;margin-bottom:14px}
-.plan ul{list-style:none;color:var(--muted);margin-bottom:22px}
-.plan li{margin:7px 0;padding-left:22px;position:relative}.plan li:before{content:'→';position:absolute;left:0;color:var(--lime)}
-.how{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.how div{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.how b{font-family:Unbounded,sans-serif;color:var(--lime);font-size:26px;display:block;margin-bottom:6px}
-.how p{color:var(--muted);font-size:15px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
+html{scroll-behavior:smooth}
+body{font-family:"Inter Tight",Arial,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;font-size:16px}
+a{color:inherit}
+.ser{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:italic;letter-spacing:0}
+.w{max-width:1280px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:16px 26px;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn .ar{width:22px;height:22px;border-radius:50%;background:var(--acc2);color:var(--ink);display:grid;place-items:center;font-size:13px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:#f4f2eecc;backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.sc{border-color:var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:26px;height:26px;border-radius:8px;background:var(--ink);position:relative}
+.logo i::after{content:"";position:absolute;inset:7px;border-radius:3px;background:var(--acc2)}
+.nl{display:flex;gap:34px;font-size:15px;font-weight:500}
+.nl a{text-decoration:none;opacity:.75}.nl a:hover{opacity:1}
+nav .btn{padding:12px 20px;font-size:14px}
+/* hero */
+.hero{padding:72px 0 40px}
+.avail{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;font-size:14px;font-weight:500}
+.avail b{width:9px;height:9px;border-radius:50%;background:#18c26b;box-shadow:0 0 0 4px #18c26b26}
+h1{font-size:clamp(52px,8.6vw,138px);line-height:.9;letter-spacing:-.055em;font-weight:700;margin:30px 0 0}
+h1 .ser{letter-spacing:-.02em;font-size:1.08em}
+.hero-b{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
+.hero-b p{font-size:20px;line-height:1.5;max-width:620px;color:#3a3936}
+.hero-b .cta{display:flex;gap:12px;flex-wrap:wrap}
+/* reel */
+.reel{margin:56px 0 0;overflow:hidden;padding:10px 0 30px}
+.track{display:flex;gap:22px;width:max-content;animation:roll 60s linear infinite}
+.reel:hover .track{animation-play-state:paused}
+.shot{width:460px;flex:none;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 1px 0 #0000000d,0 24px 50px -20px #0000004d;text-decoration:none;display:block}
+.shot .bar{height:30px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#ecebe8}
+.shot .bar i{width:9px;height:9px;border-radius:50%;background:#cfccc6}
+.shot img{display:block;width:100%;aspect-ratio:1440/1000;object-fit:cover;object-position:top}
+@keyframes roll{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:120px 0}
+.sh{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:end;margin-bottom:60px}
+h2{font-size:clamp(40px,5.4vw,84px);line-height:.95;letter-spacing:-.045em;font-weight:700}
+.sh p{font-size:18px;line-height:1.55;color:var(--mut);max-width:520px;justify-self:end}
+/* works */
+.works{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
+.work{grid-column:span 6;text-decoration:none;display:flex;flex-direction:column;gap:16px}
+.work.big{grid-column:span 12}
+.work .fr{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);position:relative;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.work:hover .fr{transform:translateY(-6px);box-shadow:0 30px 60px -30px #00000059}
+.work img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.work.big img{aspect-ratio:21/9}
+.work .open{position:absolute;right:18px;top:18px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;border-radius:999px;padding:9px 14px;opacity:0;transform:translateY(-6px);transition:.3s}
+.work:hover .open{opacity:1;transform:none}
+.wm{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.wm h3{font-size:26px;letter-spacing:-.03em;font-weight:600}
+.wm span{color:var(--mut);font-size:15px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags b{font-weight:500;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:#fffa}
+.note{margin-top:30px;font-size:14px;color:var(--mut)}
+/* principles */
+.dark{background:var(--ink);color:#f4f2ee;border-radius:40px;margin:0 16px}
+.dark .eyebrow{color:#8e8c87}
+.dark .sh p{color:#a9a7a1}
+.pr{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#2a2a2c;border-radius:24px;overflow:hidden}
+.pr div{background:var(--ink);padding:40px 34px 44px}
+.pr .n{font-family:"Instrument Serif",serif;font-style:italic;font-size:64px;color:var(--acc2);line-height:1}
+.pr h3{font-size:24px;letter-spacing:-.02em;margin:26px 0 12px;font-weight:600}
+.pr p{color:#a9a7a1;line-height:1.6}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{border-top:2px solid var(--ink);padding-top:22px}
+.step .d{font-size:13px;font-weight:600;color:var(--acc);letter-spacing:.04em}
+.step h3{font-size:22px;letter-spacing:-.02em;margin:14px 0 10px}
+.step p{color:var(--mut);line-height:1.6;font-size:15px}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px;display:flex;flex-direction:column}
+.plan.hot{background:var(--acc);color:#fff;border-color:var(--acc)}
+.plan .t{font-weight:600;font-size:15px;display:flex;justify-content:space-between}
+.plan .t em{font-style:normal;background:var(--acc2);color:var(--ink);font-size:12px;border-radius:999px;padding:4px 10px}
+.plan .p{font-size:54px;font-weight:700;letter-spacing:-.04em;margin:22px 0 4px}
+.plan .p small{font-size:20px;font-weight:500;opacity:.7}
+.plan .d{opacity:.7;font-size:15px;margin-bottom:26px}
+.plan ul{list-style:none;display:grid;gap:12px;margin-bottom:34px;flex:1}
+.plan li{display:flex;gap:12px;font-size:15px;line-height:1.45}
+.plan li::before{content:"";flex:none;width:18px;height:18px;margin-top:1px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%23e9ff5c' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.plan.hot li::before{background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%232f5bff' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
+.plan .btn{justify-content:center}
+.plan.hot .btn{background:#fff;color:var(--ink)}
+.pay{margin-top:26px;display:flex;gap:16px;align-items:center;background:var(--card);border:1px dashed #bdb8ae;border-radius:20px;padding:20px 24px;font-size:16px;line-height:1.5}
+.pay b{font-size:26px}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1.4fr;gap:60px}
+details{border-top:1px solid var(--line);padding:24px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-size:21px;font-weight:600;letter-spacing:-.02em;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:28px;line-height:.8;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);line-height:1.65;margin-top:14px;max-width:640px}
+/* order */
+.order{display:grid;grid-template-columns:1fr 1fr;gap:60px;background:var(--card);border:1px solid var(--line);border-radius:40px;padding:64px}
+.order h2 .ser{color:var(--acc)}
+.contacts{margin-top:34px;display:grid;gap:12px;font-size:17px}
+.contacts a{text-decoration:none;display:flex;gap:12px;align-items:center;font-weight:500}
+.contacts a span{width:38px;height:38px;border-radius:12px;background:var(--bg);display:grid;place-items:center;font-size:16px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
 form .full{grid-column:1/-1}
-input,select,textarea{background:#0f1218;border:1px solid var(--line);color:var(--ink);padding:14px;border-radius:12px;font:inherit}
-textarea{min-height:110px;resize:vertical}
-.note{display:none;color:var(--lime);font-weight:600}
-footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line)}
-@media(max-width:860px){.hero h1{font-size:34px}.works,.plans,.how,form{grid-template-columns:1fr}.thumb{height:220px}.thumb iframe{transform:scale(.3)}}
-</style>
-</head>
-<body>
-<header><div class="wrap"><a class="logo" href="#">The_<span>Histi</span></a><a class="btn" href="#order">Заказать сайт</a></div></header>
+label{display:grid;gap:8px;font-size:13px;font-weight:600;color:var(--mut)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid transparent;border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+textarea{resize:vertical;min-height:110px}
+form .btn{justify-content:center}
+#briefNote{display:none;font-size:14px;color:var(--mut);line-height:1.5}
+footer{padding:60px 0 50px}
+footer .w{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:30px}
+.big-sign{font-size:clamp(60px,15vw,240px);font-weight:800;letter-spacing:-.07em;line-height:.8;color:var(--ink);margin-bottom:40px;padding:0 32px;max-width:1280px;margin-inline:auto}
+.big-sign span{color:var(--acc)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:960px){.nl{display:none}.hero-b,.sh,.faq,.order{grid-template-columns:1fr}.sh p{justify-self:start}.work,.work.big{grid-column:span 12}.work.big img{aspect-ratio:16/10}.pr,.plans{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.order{padding:30px;border-radius:28px}.dark{border-radius:28px;margin:0 8px}section{padding:80px 0}.shot{width:300px}}
+@media(max-width:560px){.w{padding:0 18px}.steps{grid-template-columns:1fr}form{grid-template-columns:1fr}.hero{padding-top:40px}.hero-b p{font-size:18px}.big-sign{padding:0 18px}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}.rv{opacity:1;transform:none}}
+</style></head><body>
 
-<div class="wrap hero">
-  <h1>Продающий сайт для вашего бизнеса <span>за 3 дня</span></h1>
-  <p>Лендинги, сайты-визитки и боты для записи. Фиксированная цена, адаптация под телефоны, форма заявок и помощь с запуском. Без звонков — достаточно заполнить короткую анкету.</p>
-  <div class="b"><a class="btn" href="#order">Заполнить анкету</a><a class="btn o" href="#works">Смотреть работы</a></div>
-  <div class="badges"><div><b>3 дня</b>срок лендинга</div><div><b>от 4 000 ₽</b>фиксированная цена</div><div><b>2 правки</b>включены</div><div><b>100%</b>адаптивно под телефон</div></div>
+<nav id="nav"><div class="w">
+ <a class="logo" href="#"><i></i>The_Histi</a>
+ <div class="nl"><a href="#works">Работы</a><a href="#process">Как работаю</a><a href="#price">Цены</a><a href="#faq">Вопросы</a></div>
+ <a class="btn" href="#order">Обсудить сайт</a>
+</div></nav>
+
+<header class="hero"><div class="w">
+ <span class="avail"><b></b>Беру новые проекты на декабрь</span>
+ <h1>Сайты, после<br>которых <span class="ser">звонят.</span></h1>
+ <div class="hero-b">
+  <p>Делаю сайты для салонов, барбершопов, сервисов и мастерских. Не шаблон с заменой логотипа: свой характер под ваш бизнес, цены на виду и запись в пару касаний — заявки сразу приходят вам в Telegram.</p>
+  <div class="cta"><a class="btn" href="#order">Обсудить проект <span class="ar">→</span></a><a class="btn ghost" href="#works">Смотреть работы</a></div>
+ </div>
 </div>
+ <div class="reel" aria-hidden="true"><div class="track">
+  <a class="shot" href="nails/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/nails.png" alt=""></a>
+  <a class="shot" href="repair/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/repair.png" alt=""></a>
+  <a class="shot" href="salon/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/salon.png" alt=""></a>
+  <a class="shot" href="barber/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/barber.png" alt=""></a>
+  <a class="shot" href="atelier/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/atelier.png" alt=""></a>
+  <a class="shot" href="nails/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/nails.png" alt=""></a>
+  <a class="shot" href="repair/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/repair.png" alt=""></a>
+  <a class="shot" href="salon/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/salon.png" alt=""></a>
+  <a class="shot" href="barber/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/barber.png" alt=""></a>
+  <a class="shot" href="atelier/"><div class="bar"><i></i><i></i><i></i></div><img src="shots/atelier.png" alt=""></a>
+ </div></div>
+</header>
 
-<section id="works"><div class="wrap">
-  <h2>Примеры работ</h2>
-  <div class="works">
-    <a class="work" href="coffee/index.html" target="_blank"><div class="thumb"><iframe src="coffee/index.html" loading="lazy" scrolling="no" tabindex="-1" title="Кофейня"></iframe></div><div class="t"><div><b>Кофейня «Зерно»</b><br><small>Меню, онлайн-заказ с собой</small></div><span class="tagx">Лендинг</span></div></a>
-    <a class="work" href="barber/index.html" target="_blank"><div class="thumb"><iframe src="barber/index.html" loading="lazy" scrolling="no" tabindex="-1" title="Барбершоп"></iframe></div><div class="t"><div><b>Барбершоп «Бритва»</b><br><small>Прайс, мастера, онлайн-запись</small></div><span class="tagx">Лендинг + запись</span></div></a>
-    <a class="work" href="remont/index.html" target="_blank"><div class="thumb"><iframe src="remont/index.html" loading="lazy" scrolling="no" tabindex="-1" title="Ремонт"></iframe></div><div class="t"><div><b>Ремонт «Прораб»</b><br><small>Калькулятор сметы, заявки на замер</small></div><span class="tagx">Сайт + калькулятор</span></div></a>
-    <a class="work" href="tutor/index.html" target="_blank"><div class="thumb"><iframe src="tutor/index.html" loading="lazy" scrolling="no" tabindex="-1" title="Репетитор"></iframe></div><div class="t"><div><b>Репетитор по математике</b><br><small>Тарифы, мини-тест, запись на урок</small></div><span class="tagx">Лендинг</span></div></a>
-    <a class="work" href="demo-masterskaya/index.html" target="_blank"><div class="thumb"><iframe src="demo-masterskaya/index.html" loading="lazy" scrolling="no" tabindex="-1" title="Мастерская"></iframe></div><div class="t"><div><b>Мастер Виктор</b><br><small>Ремонт обуви и ключи, услуги и контакты</small></div><span class="tagx">Сайт-визитка</span></div></a>
-  </div>
+<section id="works"><div class="w">
+ <div class="sh rv"><div><p class="eyebrow">Работы · 2026</p><h2 style="margin-top:16px">Пять бизнесов —<br><span class="ser">пять характеров</span></h2></div>
+  <p>Каждый проект начинается с вопроса «чем вы отличаетесь от соседа?». Ответ становится дизайном: шрифтом, цветом, первой фразой.</p></div>
+ <div class="works">
+  <a class="work big rv" href="nails/"><div class="fr"><img src="shots/nails.png" alt="Сайт ногтевой студии «Миндаль»" loading="lazy"><span class="open">Открыть сайт ↗</span></div>
+   <div class="wm"><h3>Миндаль</h3><span>Ногтевая студия</span></div>
+   <div class="tags"><b>Редакционный стиль</b><b>Прайс-меню</b><b>Запись со слотами</b></div></a>
+  <a class="work rv" href="repair/"><div class="fr"><img src="shots/repair.png" alt="Сайт сервиса Pixel Fix" loading="lazy"><span class="open">Открыть сайт ↗</span></div>
+   <div class="wm"><h3>Pixel Fix</h3><span>Ремонт телефонов</span></div>
+   <div class="tags"><b>Калькулятор ремонта</b><b>Тёмная тема</b></div></a>
+  <a class="work rv" href="salon/"><div class="fr"><img src="shots/salon.png" alt="Сайт салона «Амальфи»" loading="lazy"><span class="open">Открыть сайт ↗</span></div>
+   <div class="wm"><h3>Амальфи</h3><span>Салон красоты</span></div>
+   <div class="tags"><b>Иллюстрация</b><b>Мастера</b><b>Категории услуг</b></div></a>
+  <a class="work rv" href="barber/"><div class="fr"><img src="shots/barber.png" alt="Сайт барбершопа Hair vs Beard" loading="lazy"><span class="open">Открыть сайт ↗</span></div>
+   <div class="wm"><h3>Hair vs Beard</h3><span>Барбершоп</span></div>
+   <div class="tags"><b>Постерный стиль</b><b>Комбо-услуги</b></div></a>
+  <a class="work rv" href="atelier/"><div class="fr"><img src="shots/atelier.png" alt="Сайт ателье «Мерка»" loading="lazy"><span class="open">Открыть сайт ↗</span></div>
+   <div class="wm"><h3>Мерка</h3><span>Ателье</span></div>
+   <div class="tags"><b>Оценка по фото</b><b>До / после</b></div></a>
+ </div>
+ <p class="note rv">Это демо-проекты: бренды и адреса вымышлены. Так выглядит уровень, с которого я начинаю ваш сайт.</p>
 </div></section>
 
-<section id="prices"><div class="wrap">
-  <h2>Пакеты и цены</h2>
-  <div class="plans">
-    <div class="plan"><h3>Лендинг</h3><div class="p">6 000 ₽</div><div class="d">3 дня</div><ul><li>Одна страница до 7 блоков</li><li>Форма заявки на почту или в мессенджер</li><li>Адаптация под телефоны</li><li>2 круга правок</li></ul><a class="btn o" href="#order">Выбрать</a></div>
-    <div class="plan hot"><h3>Лендинг + бот записи</h3><div class="p">9 500 ₽</div><div class="d">5 дней</div><ul><li>Всё из «Лендинга»</li><li>Telegram-бот для онлайн-записи</li><li>Подключение домена и хостинга</li><li>Яндекс Метрика</li></ul><a class="btn" href="#order">Выбрать</a></div>
-    <div class="plan"><h3>Бот для записи</h3><div class="p">4 000 ₽</div><div class="d">4 дня</div><ul><li>Запись клиентов на время</li><li>Напоминания и отмена</li><li>Уведомления владельцу</li><li>Инструкция по работе</li></ul><a class="btn o" href="#order">Выбрать</a></div>
-  </div>
+<section class="dark"><div class="w">
+ <div class="sh rv"><div><p class="eyebrow">Принципы</p><h2 style="margin-top:16px">Красиво —<br><span class="ser" style="color:var(--acc2)">недостаточно</span></h2></div>
+  <p>Сайт локального бизнеса должен делать одну работу: превращать «посмотрю» в «записался». Всё остальное служит этому.</p></div>
+ <div class="pr rv">
+  <div><span class="n">01</span><h3>Цена видна сразу</h3><p>Люди уходят, когда не понимают, сколько это стоит. Прайс — на первом экране прокрутки, без «уточняйте у администратора».</p></div>
+  <div><span class="n">02</span><h3>Запись в два касания</h3><p>Кнопка всегда под пальцем. Заявка приходит вам в Telegram или в вашу YClients / Dikidi — ничего нового осваивать не нужно.</p></div>
+  <div><span class="n">03</span><h3>Сначала телефон</h3><p>Девять из десяти клиентов откроют сайт со смартфона. Каждый экран проверяю на мобильном раньше, чем на компьютере.</p></div>
+ </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>Как проходит работа</h2>
-  <div class="how">
-    <div><b>1</b><h3>Анкета</h3><p>Ниша, цвета, тексты и фото — 5 минут</p></div>
-    <div><b>2</b><h3>Черновик</h3><p>Делаю макет под ваш бизнес</p></div>
-    <div><b>3</b><h3>Проверка</h3><p>Смотрите и просите правки</p></div>
-    <div><b>4</b><h3>Оплата и запуск</h3><p>Платите, только если понравилось</p></div>
-  </div>
+<section id="process"><div class="w">
+ <div class="sh rv"><div><p class="eyebrow">Процесс</p><h2 style="margin-top:16px">От первого<br>сообщения <span class="ser">до запуска</span></h2></div>
+  <p>Вы тратите на проект около часа своего времени: ответить на вопросы, прислать фото и посмотреть результат.</p></div>
+ <div class="steps">
+  <div class="step rv"><span class="d">День 1</span><h3>Короткий бриф</h3><p>Десять вопросов в Telegram: услуги, цены, чем вы гордитесь, кто ваши клиенты.</p></div>
+  <div class="step rv"><span class="d">День 2</span><h3>Дизайн главной</h3><p>Показываю первый экран и общий стиль. Правим, пока не скажете «да, это мы».</p></div>
+  <div class="step rv"><span class="d">День 3–4</span><h3>Весь сайт</h3><p>Услуги, мастера, работы, контакты, запись. Проверяю на телефонах и в браузерах.</p></div>
+  <div class="step rv"><span class="d">День 5</span><h3>Запуск</h3><p>Подключаю домен, Яндекс Карты и заявки. Показываю, как менять цены самим.</p></div>
+ </div>
 </div></section>
 
-<section id="order"><div class="wrap">
-  <h2>Анкета на сайт</h2>
+<section id="price" style="padding-top:0"><div class="w">
+ <div class="sh rv"><div><p class="eyebrow">Цены</p><h2 style="margin-top:16px">Честно <span class="ser">и заранее</span></h2></div>
+  <p>Цена фиксируется до начала работы и не растёт по ходу. Домен (от 200 ₽ в год) оплачивается отдельно — он будет оформлен на вас.</p></div>
+ <div class="plans">
+  <div class="plan rv"><div class="t">Визитка</div><div class="p">6 000 <small>₽</small></div><div class="d">3 дня · для частного мастера</div>
+   <ul><li>Одна страница: о вас, услуги и цены, контакты</li><li>Кнопки «Написать» в Telegram и WhatsApp</li><li>Адаптация под телефоны</li><li>Две правки после сдачи</li></ul>
+   <a class="btn ghost" href="#order">Выбрать</a></div>
+  <div class="plan hot rv"><div class="t">Сайт с записью <em>чаще всего</em></div><div class="p">9 500 <small>₽</small></div><div class="d">5 дней · салон, барбершоп, сервис</div>
+   <ul><li>Всё из «Визитки»</li><li>Мастера, работы, отзывы с Яндекс Карт</li><li>Онлайн-запись: заявки в Telegram или ваша YClients / Dikidi</li><li>Домен, Яндекс Карты и Метрика</li><li>Месяц поддержки</li></ul>
+   <a class="btn" href="#order">Выбрать</a></div>
+  <div class="plan rv"><div class="t">Большой сайт</div><div class="p">от 20 000 <small>₽</small></div><div class="d">7–10 дней · сеть или много услуг</div>
+   <ul><li>Несколько страниц и филиалов</li><li>Калькулятор, каталог или подбор услуги</li><li>Тексты под поиск Яндекса</li><li>Индивидуальные иллюстрации</li></ul>
+   <a class="btn ghost" href="#order">Обсудить</a></div>
+ </div>
+ <div class="pay rv"><b>30 / 70</b><span>30% — после того, как вы утвердите дизайн главной. Остальное — после запуска. Не понравился дизайн — ничего не платите.</span></div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="w faq">
+ <div class="rv"><p class="eyebrow">Вопросы</p><h2 style="margin-top:16px">Что обычно<br><span class="ser">спрашивают</span></h2></div>
+ <div class="rv">
+  <details open><summary>Почему так недорого?</summary><p>Я только начинаю брать заказы и собираю портфолио из настоящих проектов. Поэтому цены ниже студийных, а оплата — после того, как вам понравится дизайн.</p></details>
+  <details><summary>У нас нет хороших фото. Что делать?</summary><p>Подскажу, как снять работы на телефон, чтобы выглядело дорого. Пока фото нет — дизайн держится на типографике и графике, как в демо выше.</p></details>
+  <details><summary>Сможем сами менять цены?</summary><p>Да. Покажу, где и как поменять цены и услуги. Если неудобно — в первый месяц поменяю сам бесплатно.</p></details>
+  <details><summary>Мы уже записываем через YClients или Dikidi</summary><p>Отлично — кнопка «Записаться» поведёт прямо в вашу систему. Ничего переносить не нужно.</p></details>
+  <details><summary>Сайт будет в Яндексе и на Картах?</summary><p>Подключу сайт к вашей карточке на Яндекс Картах и в 2ГИС, добавлю Метрику, чтобы было видно, сколько людей заходит и откуда.</p></details>
+ </div>
+</div></section>
+
+<section id="order" style="padding-top:0"><div class="w">
+ <div class="order rv">
+  <div><p class="eyebrow">Новый проект</p><h2 style="margin-top:16px">Расскажите<br>о бизнесе — <span class="ser">отвечу сегодня</span></h2>
+   <p style="margin-top:22px;color:var(--mut);font-size:17px;line-height:1.6;max-width:440px">Заполните пару полей — откроется Telegram с готовым сообщением. Или напишите напрямую:</p>
+   <div class="contacts"><a href="https://t.me/swatbol1"><span>✈</span>@swatbol1 в Telegram</a><a href="mailto:the_histi@mail.ru"><span>@</span>the_histi@mail.ru</a></div></div>
   <form id="brief">
-    <input required placeholder="Название бизнеса">
-    <select><option>Лендинг — 6 000 ₽</option><option>Лендинг + бот записи — 9 500 ₽</option><option>Бот для записи — 4 000 ₽</option></select>
-    <input placeholder="Сфера (кафе, салон, ремонт…)">
-    <input placeholder="Любимые цвета или пример сайта">
-    <textarea class="full" placeholder="Что должен уметь сайт? Какие услуги и цены показать?"></textarea>
-    <input class="full" required placeholder="Telegram, MAX или почта для связи">
-    <button class="btn full" type="submit">Отправить анкету</button>
-    <textarea class="full" id="briefText" readonly hidden rows="8"></textarea><p class="note full" id="briefNote"></p>
+   <label>Название бизнеса<input required placeholder="Например, барбершоп «Север»"></label>
+   <label>Что нужно<select><option>Сайт с записью — 9 500 ₽</option><option>Визитка — 6 000 ₽</option><option>Большой сайт — от 20 000 ₽</option><option>Пока не знаю</option></select></label>
+   <label>Сфера<input placeholder="Салон, сервис, ателье…"></label>
+   <label>Ссылка на Яндекс Карты или соцсети<input placeholder="Необязательно"></label>
+   <label class="full">Что важно учесть<textarea placeholder="Сколько услуг, есть ли онлайн-запись, к какому сроку нужно"></textarea></label>
+   <label class="full">Как с вами связаться<input required placeholder="Telegram, телефон или почта"></label>
+   <button class="btn full" type="submit">Отправить в Telegram <span class="ar">→</span></button>
+   <textarea id="briefText" class="full" readonly hidden></textarea>
+   <p id="briefNote" class="full"></p>
   </form>
+ </div>
 </div></section>
 
-<footer>Связь: <a href="https://t.me/swatbol1">Telegram @swatbol1</a> · <a href="mailto:the_histi@mail.ru">the_histi@mail.ru</a><br>Made by The_Histi ·Все проекты в портфолио — демонстрационные, названия вымышлены.</footer>
+<div class="big-sign">The_Histi<span>.</span></div>
+<footer><div class="w"><span>Made by The_Histi · Сайты для локального бизнеса · 2026</span><span>Проекты в портфолио — демонстрационные, бренды вымышлены</span><span><a href="https://t.me/swatbol1">Telegram</a> · <a href="mailto:the_histi@mail.ru">Почта</a></span></div></footer>
+
 <script>
-// Впиши сюда ник Telegram для заявок без @
 const CONTACT = 'swatbol1';
+const nav = document.getElementById('nav');
+addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 10), {passive: true});
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
 document.getElementById('brief').addEventListener('submit', e => {
   e.preventDefault();
   const f = e.target, box = document.getElementById('briefText'), note = document.getElementById('briefNote');
-  const names = ['Бизнес', 'Пакет', 'Сфера', 'Стиль', 'Задача', 'Связь'];
+  const names = ['Бизнес', 'Пакет', 'Сфера', 'Ссылка', 'Детали', 'Связь'];
   const fields = [...f.querySelectorAll('input,select,textarea:not([readonly])')];
-  const text = 'Заявка на сайт\n' + fields.map((x, i) => names[i] + ': ' + (x.value || '—')).join('\n');
+  const text = 'Заявка на сайт\n' + fields.map((x, i) => names[i] + ': ' + (x.value.trim() || '—')).join('\n');
   box.value = text; box.hidden = false; note.style.display = 'block';
-  if (CONTACT) {
-    note.textContent = 'Открываю Telegram: нажмите там «Отправить». Если не открылся, скопируйте текст выше и напишите @' + CONTACT + ' или на почту the_histi@mail.ru';
-    window.open('https://t.me/' + CONTACT + '?text=' + encodeURIComponent(text), '_blank');
-  } else {
-    note.textContent = 'Заявка составлена, но ещё не отправлена. Скопируйте текст и пришлите его в переписку, откуда вы пришли.';
-  }
+  note.textContent = 'Открываю Telegram — нажмите там «Отправить». Не открылся? Скопируйте текст выше и напишите @' + CONTACT + ' или на the_histi@mail.ru';
+  window.open('https://t.me/' + CONTACT + '?text=' + encodeURIComponent(text), '_blank');
 });
 </script>
-</body>
-</html>
+</body></html>

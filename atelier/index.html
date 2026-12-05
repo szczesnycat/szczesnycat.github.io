@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мерка — ателье</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#efe7da;--ink:#2a211b;--chalk:#fff;--thread:#b23a2b;--tape:#e8c15a;--mut:#7a6d61}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Golos Text",Arial,sans-serif;background:var(--paper);color:var(--ink);background-image:radial-gradient(#2a211b0d 1px,transparent 1px);background-size:6px 6px}
+.fr{font-family:Fraunces,Georgia,serif}
+.draft{background:var(--ink);color:var(--paper);font-size:12px;text-align:center;padding:7px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 5vw}
+.logo{font-size:24px;font-weight:600}
+.logo i{color:var(--thread)}
+.btn{background:var(--ink);color:var(--paper);padding:15px 26px;border-radius:4px;text-decoration:none;font-weight:600;display:inline-block;font-size:15px}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.tape{height:44px;background:var(--tape);position:relative;
+ background-image:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 12px),repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 60px);
+ background-size:auto 12px,auto 22px;background-repeat:repeat-x;background-position:0 0,0 0;transform:rotate(-1.2deg);margin:0 -2vw;box-shadow:0 6px 0 #0001}
+.tape span{position:absolute;bottom:6px;font-size:11px;font-weight:600}
+.hero{padding:60px 5vw 90px;display:grid;grid-template-columns:1.3fr 1fr;gap:5vw;align-items:center}
+.k{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--thread)}
+h1{font-size:clamp(52px,7.4vw,112px);line-height:.92;font-weight:400;letter-spacing:-.02em;margin:22px 0 26px}
+h1 i{color:var(--thread)}
+.lead{font-size:18px;line-height:1.6;max-width:470px;color:#4e4339;margin-bottom:30px}
+.card{background:var(--chalk);padding:30px;border-radius:6px;position:relative;box-shadow:0 1px 0 #0001,0 20px 50px #2a211b1f;transform:rotate(1.5deg)}
+.card::before{content:"";position:absolute;inset:12px;border:2px dashed #b23a2b55;border-radius:4px;pointer-events:none}
+.card h3{font-family:Fraunces,serif;font-size:28px;font-weight:400;margin-bottom:6px}
+.card p{color:var(--mut);font-size:14px;margin-bottom:18px}
+.drop{border:1.5px solid var(--ink);border-radius:4px;padding:28px;text-align:center;font-size:15px;margin-bottom:12px}
+.drop b{display:block;font-size:30px;line-height:1;margin-bottom:8px;color:var(--thread)}
+.in{border-bottom:1.5px solid var(--ink);padding:14px 0;color:var(--mut);font-size:15px}
+.card .btn{width:100%;text-align:center;margin-top:20px}
+.pin{position:absolute;top:-14px;right:30px;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff8a7a,var(--thread));box-shadow:0 4px 6px #0003}
+section{padding:90px 5vw}
+h2{font-size:clamp(40px,5vw,72px);font-weight:400;line-height:.95}
+h2 i{color:var(--thread)}
+.list{margin-top:44px;border-top:1.5px solid var(--ink)}
+.it{display:grid;grid-template-columns:60px 1fr auto;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid #2a211b33}
+.it .n{font-family:Fraunces,serif;font-size:20px;color:var(--thread)}
+.it b{font-size:20px;font-weight:500}.it small{display:block;color:var(--mut);margin-top:4px;font-size:14px}
+.it .p{font-family:Fraunces,serif;font-size:28px;white-space:nowrap}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.ba{aspect-ratio:4/3;border-radius:6px;position:relative;overflow:hidden;background:#d8cbb8}
+.ba span{position:absolute;top:14px;left:14px;background:var(--chalk);font-size:12px;font-weight:600;padding:6px 10px;border-radius:3px}
+.ba .gar{position:absolute;left:30%;right:30%;top:14%;bottom:0;background:#3c4a5c;clip-path:polygon(18% 0,82% 0,100% 100%,58% 100%,50% 30%,42% 100%,0 100%)}
+.ba.after .gar{left:33%;right:33%;clip-path:polygon(16% 0,84% 0,92% 100%,56% 100%,50% 30%,44% 100%,8% 100%)}
+.ba .hem{position:absolute;bottom:18%;left:25%;right:25%;border-top:2px dashed var(--thread)}
+footer{padding:30px 5vw;display:flex;justify-content:space-between;font-size:14px;color:var(--mut);border-top:1.5px solid var(--ink)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding:44px 5vw 70px}.card{transform:none}.duo{grid-template-columns:1fr}.it{grid-template-columns:36px 1fr;}.it .p{grid-column:2;font-size:22px}section{padding:64px 5vw}}
+</style></head><body>
+<div class="draft">Демо-проект · бренд, адрес и цены вымышлены · сделано The_Histi</div>
+<nav><div class="logo fr">Мерка<i>.</i></div><a class="btn" href="#">Оценить ремонт</a></nav>
+<div class="tape"><span style="left:6%">10</span><span style="left:20%">20</span><span style="left:34%">30</span><span style="left:48%">40</span><span style="left:62%">50</span><span style="left:76%">60</span><span style="left:90%">70</span></div>
+<div class="hero">
+ <div><p class="k">Чистопрудный бул., 6 · у метро</p>
+  <h1 class="fr">Сядет как<br><i>сшитое</i> на вас</h1>
+  <p class="lead">Подошьём, ушьём, заменим молнию или сошьём с нуля. Сфотографируйте вещь — назовём цену и срок, ещё не выходя из дома.</p>
+  <a class="btn" href="#">Прислать фото вещи</a>&nbsp; <a class="btn o" href="#price">Прайс</a>
+  <p style="margin-top:34px;font-size:15px"><b class="fr" style="font-size:26px">5,0 ★</b>&nbsp; по отзывам 300+ клиентов</p></div>
+ <div class="card"><div class="pin"></div><h3>Оценка по фото</h3><p>Ответим в Telegram за 15 минут</p>
+  <div class="drop"><b>+</b>Добавьте фото вещи</div>
+  <div class="in">Что нужно сделать? Например: «подшить джинсы на 4 см»</div>
+  <div class="in">Телефон или Telegram</div>
+  <a class="btn" href="#">Узнать цену</a></div>
+</div>
+<section id="price"><p class="k">Прайс</p><h2 class="fr" style="margin-top:14px">Чаще всего <i>приносят</i></h2>
+ <div class="list">
+  <div class="it"><span class="n">01</span><div><b>Подшить брюки или джинсы</b><small>с сохранением фабричного шва</small></div><span class="p">от 500 ₽</span></div>
+  <div class="it"><span class="n">02</span><div><b>Заменить молнию</b><small>куртка, брюки, платье</small></div><span class="p">от 600 ₽</span></div>
+  <div class="it"><span class="n">03</span><div><b>Ушить по фигуре</b><small>по боковым швам</small></div><span class="p">от 800 ₽</span></div>
+  <div class="it"><span class="n">04</span><div><b>Укоротить рукава</b><small>пиджак, пальто, куртка</small></div><span class="p">от 700 ₽</span></div>
+  <div class="it"><span class="n">05</span><div><b>Пошив по меркам</b><small>от эскиза до примерки</small></div><span class="p">по эскизу</span></div>
+ </div></section>
+<section style="padding-top:0"><h2 class="fr">До <i>и</i> после</h2>
+ <div class="duo"><div class="ba"><span>До</span><div class="gar"></div></div><div class="ba after"><span>После · ушили и подшили</span><div class="gar"></div><div class="hem"></div></div></div>
+ <p style="margin-top:14px;color:var(--mut);font-size:14px">Здесь будут фото ваших работ.</p></section>
+<footer><span class="fr" style="font-size:20px;color:var(--ink)">Мерка<i style="color:var(--thread)">.</i></span><span>Чистопрудный бул., 6 · Made by The_Histi</span></footer>
+</body></html>

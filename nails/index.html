@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Миндаль — ногтевая студия</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1416;--cream:#f6efe9;--rose:#c9566f;--blush:#ead4cf;--line:#d9c8c0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.draft{background:var(--ink);color:#f6efe9;font-size:12px;text-align:center;padding:7px 12px;letter-spacing:.02em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;border-bottom:1px solid var(--line)}
+.logo{font-size:26px;font-style:italic}
+nav .links{display:flex;gap:34px;font-size:14px}
+nav a{color:inherit;text-decoration:none}
+.pill{border:1px solid var(--ink);border-radius:999px;padding:11px 22px;font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;display:inline-block}
+.pill.dark{background:var(--ink);color:var(--cream)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;min-height:620px;border-bottom:1px solid var(--line)}
+.hero-l{padding:64px 5vw 48px;display:flex;flex-direction:column;justify-content:space-between}
+h1{font-size:clamp(58px,8.4vw,132px);line-height:.86;font-weight:500;letter-spacing:-.02em}
+h1 i{color:var(--rose)}
+.lead{max-width:400px;font-size:16px;line-height:1.6;color:#5b4b4e;margin:28px 0 30px}
+.meta{display:flex;gap:40px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line)}
+.meta b{display:block;font-family:"Cormorant Garamond",serif;font-size:40px;font-weight:500;line-height:1}
+.meta span{font-size:12px;color:#7d6b6e}
+.hero-r{background:var(--blush);position:relative;overflow:hidden;border-left:1px solid var(--line)}
+.hand{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:14px;padding-bottom:0}
+.f{width:58px;border-radius:30px 30px 0 0;background:linear-gradient(#e9c9bd,#ddb3a5);position:relative}
+.f::before{content:"";position:absolute;left:9px;right:9px;top:10px;height:62px;border-radius:22px 22px 10px 10px;background:var(--c);box-shadow:inset -6px -8px 0 rgba(0,0,0,.08),inset 6px 6px 10px rgba(255,255,255,.45)}
+.f1{height:300px;--c:#7a1f35}.f2{height:390px;--c:#c9566f}.f3{height:420px;--c:#e8a3a7}.f4{height:380px;--c:#f3d9cf}.f5{height:250px;--c:#3b1a22;transform:rotate(-14deg);transform-origin:bottom}
+.season{position:absolute;top:26px;left:26px;right:26px;display:flex;justify-content:space-between;color:#7a4a52}
+.sw{display:flex;gap:8px;position:absolute;top:70px;left:26px}
+.sw i{width:26px;height:26px;border-radius:50%;background:var(--c);border:2px solid #fff6}
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);padding:16px 0;font-family:"Cormorant Garamond",serif;font-size:28px;font-style:italic}
+.ticker div{display:inline-block;animation:t 30s linear infinite}
+.ticker span{margin:0 26px;color:var(--rose)}
+@keyframes t{to{transform:translateX(-50%)}}
+section{padding:90px 5vw}
+.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:40px;gap:20px}
+h2{font-size:clamp(40px,5vw,72px);font-weight:500;line-height:.95}
+.menu{columns:2;column-gap:70px}
+.row{break-inside:avoid;display:flex;align-items:baseline;gap:10px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row .n{font-size:17px}.row small{display:block;color:#8b797c;font-size:13px;margin-top:3px}
+.row .d{flex:1;border-bottom:1px dotted #bba;transform:translateY(-4px)}
+.row .p{font-family:"Cormorant Garamond",serif;font-size:26px}
+.book{background:var(--ink);color:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.book h2 i{color:#e8a3a7}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0}
+.slots b{border:1px solid #ffffff33;border-radius:12px;padding:12px 0;text-align:center;font-weight:500;font-size:15px}
+.slots b.on{background:var(--cream);color:var(--ink)}
+.slots b.off{opacity:.3;text-decoration:line-through}
+.field{border-bottom:1px solid #ffffff44;padding:16px 0;color:#ffffff88;font-size:15px}
+.book .pill{border-color:var(--cream);background:var(--cream);color:var(--ink);margin-top:26px}
+footer{display:flex;justify-content:space-between;padding:30px 5vw;font-size:13px;color:#7d6b6e;border-top:1px solid var(--line)}
+@media(max-width:820px){nav .links{display:none}.hero{grid-template-columns:1fr}.hero-r{height:360px;border-left:0;border-top:1px solid var(--line)}.menu{columns:1}.book{grid-template-columns:1fr;gap:20px}.meta{gap:24px}section{padding:64px 5vw}.f{width:44px}.f1{height:200px}.f2{height:260px}.f3{height:280px}.f4{height:250px}.f5{height:170px}}
+</style></head><body>
+<div class="draft">Демо-проект · бренд, адрес и цены вымышлены · сделано The_Histi</div>
+<nav><div class="logo serif">Миндаль</div><div class="links"><a href="#">Услуги</a><a href="#">Мастера</a><a href="#">Работы</a><a href="#">Контакты</a></div><a class="pill dark" href="#book">Записаться</a></nav>
+<div class="hero">
+ <div class="hero-l">
+  <div><p class="tag">Ногтевая студия · Пресненская наб., 8</p>
+  <h1 class="serif" style="margin-top:26px">Руки,<br>на которые<br><i>смотрят.</i></h1>
+  <p class="lead">Чистый аппаратный маникюр, ровное покрытие под кутикулу и стерильный инструмент из крафт-пакета. Носится три недели без сколов.</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="pill dark" href="#book">Выбрать время</a><a class="pill" href="#price">Смотреть цены</a></div></div>
+  <div class="meta"><div><b>5,0</b><span>средняя оценка гостей</span></div><div><b>412</b><span>оценок клиентов</span></div><div><b>3 нед.</b><span>держится покрытие</span></div></div>
+ </div>
+ <div class="hero-r">
+  <div class="season tag"><span>Палитра сезона</span><span>Зима 2026</span></div>
+  <div class="sw"><i style="--c:#7a1f35"></i><i style="--c:#c9566f"></i><i style="--c:#e8a3a7"></i><i style="--c:#f3d9cf"></i><i style="--c:#3b1a22"></i></div>
+  <div class="hand"><div class="f f5"></div><div class="f f1"></div><div class="f f2"></div><div class="f f3"></div><div class="f f4"></div></div>
+ </div>
+</div>
+<div class="ticker"><div>Маникюр <span>✦</span> Педикюр <span>✦</span> Наращивание <span>✦</span> Френч <span>✦</span> Укрепление гелем <span>✦</span> Дизайн <span>✦</span> Маникюр <span>✦</span> Педикюр <span>✦</span> Наращивание <span>✦</span> Френч <span>✦</span> Укрепление гелем <span>✦</span> Дизайн <span>✦</span></div></div>
+<section id="price">
+ <div class="head"><h2 class="serif">Прайс<br><i style="color:var(--rose)">без сюрпризов</i></h2><p class="tag">Цена фиксируется при записи</p></div>
+ <div class="menu">
+  <div class="row"><div><div class="n">Маникюр + покрытие гель-лак</div><small>снятие, форма, кутикула</small></div><div class="d"></div><div class="p serif">1 800</div></div>
+  <div class="row"><div><div class="n">Маникюр без покрытия</div><small>комби или аппаратный</small></div><div class="d"></div><div class="p serif">900</div></div>
+  <div class="row"><div><div class="n">Укрепление гелем</div><small>для тонких ногтей</small></div><div class="d"></div><div class="p serif">+400</div></div>
+  <div class="row"><div><div class="n">Наращивание</div><small>до длины 2</small></div><div class="d"></div><div class="p serif">3 000</div></div>
+  <div class="row"><div><div class="n">Педикюр + покрытие</div><small>стопы и пальчики</small></div><div class="d"></div><div class="p serif">2 500</div></div>
+  <div class="row"><div><div class="n">Френч / дизайн</div><small>за 1 ноготь</small></div><div class="d"></div><div class="p serif">100</div></div>
+ </div>
+</section>
+<section class="book" id="book">
+ <div><p class="tag" style="opacity:.6">Онлайн-запись</p><h2 class="serif" style="margin-top:16px">Выберите<br><i>своё время</i></h2><p style="margin-top:22px;opacity:.7;line-height:1.6;max-width:380px">Заявка сразу приходит администратору в Telegram — подтвердим в течение 15 минут.</p></div>
+ <div><p class="tag" style="opacity:.6">Суббота, 12 декабря</p>
+  <div class="slots"><b class="off">10:00</b><b>11:30</b><b class="on">13:00</b><b>14:30</b><b class="off">16:00</b><b>17:30</b><b>19:00</b><b class="off">20:30</b></div>
+  <div class="field">Имя</div><div class="field">Телефон</div><div class="field">Маникюр + покрытие · 1 800 ₽</div>
+  <a class="pill" href="#">Записаться на 13:00 →</a></div>
+</section>
+<footer><span class="serif" style="font-size:20px;font-style:italic;color:var(--ink)">Миндаль</span><span>Пресненская наб., 8 · ежедневно · Made by The_Histi</span></footer>
+</body></html>
